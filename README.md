@@ -39,7 +39,7 @@ Desenvolver competências em bancos de dados relacionais, configuração de ambi
 
 ## Demonstração
 
-![Desafio SQL no DBeaver](Captura de tela 2026-11-30 103212.png)
+(https://github.com/LaryChristine/sql-postgresql-emprega-dados/blob/476838e6548872c399a2a5895a38bfb255fff253/Captura%20de%20tela%202026-11-30%20103212.png)
 
 ## Como executar
 
