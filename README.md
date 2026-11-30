@@ -39,7 +39,7 @@ Desenvolver competências em bancos de dados relacionais, configuração de ambi
 
 ## Demonstração
 
-![Desafio SQL no DBeaver](imagens/desafio_dbeaver.png)
+![Desafio SQL no DBeaver](Captura de tela 2026-11-30 103212.png)
 
 ## Como executar
 
